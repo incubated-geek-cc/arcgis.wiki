@@ -13,5 +13,3 @@ This web app uses 'QueryTask', 'FeatureLayer' based on ArcGis API as well as jQu
 # Feature Layer (Editable Info Template) Screenshot
 ![https://cloud.githubusercontent.com/assets/21192521/21071532/2bd96b14-bede-11e6-8495-6a238a2c5984.png]
 (https://cloud.githubusercontent.com/assets/21192521/21071532/2bd96b14-bede-11e6-8495-6a238a2c5984.png)
-
-![https://cloud.githubusercontent.com/assets/21192521/20956841/680d55ea-bc87-11e6-9e39-48622857c5cf.png](https://cloud.githubusercontent.com/assets/21192521/20956841/680d55ea-bc87-11e6-9e39-48622857c5cf.png)
